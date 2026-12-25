@@ -2,7 +2,9 @@
 
 **A 2D puppet that breathes, looks around, talks, waves and hops in the browser, made of layered drawings.** For VTubers, stream characters, mascots or talking bots. Nothing to install besides Python, no build step, no dependencies.
 
-![Novelo, the example character, in five moments: idle, waving, hands on hips, hopping and pointing](docs/novelo.png)
+[![Novelo is built layer by layer, turns its head, waves, talks, hops and puts its hands on its hips](docs/novelo.gif)](docs/novelo.mp4)
+
+[Watch the full-quality video](docs/novelo.mp4)
 
 *Novelo, the bundled example. Its art is free (CC0). [Português](README.md)*
 

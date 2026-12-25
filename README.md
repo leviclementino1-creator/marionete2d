@@ -2,7 +2,9 @@
 
 **Um boneco 2D que respira, olha, fala, acena e pula no navegador, feito com desenhos separados em camadas.** Para VTuber, personagem de live, mascote ou bot com voz. Sem instalar nada além do Python, sem etapa de compilação e sem dependências.
 
-![O Novelo, personagem de exemplo, em cinco momentos: parado, acenando, com as mãos na cintura, pulando e apontando](docs/novelo.png)
+[![O Novelo se monta camada por camada, vira a cabeça, acena, fala, pula e põe as mãos na cintura](docs/novelo.gif)](docs/novelo.mp4)
+
+[Ver o vídeo em qualidade cheia](docs/novelo.mp4)
 
 *Novelo, o exemplo que vem junto. A arte dele é livre (CC0). [English](README.en.md)*
 
