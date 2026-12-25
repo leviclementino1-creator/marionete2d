@@ -1,0 +1,9 @@
+{
+  "name": "marionete2d",
+  "version": "0.1.0",
+  "description": "Data-driven 2D puppet engine for the browser: layers, meshes, springs. No build step, no dependencies.",
+  "type": "module",
+  "main": "engine/index.js",
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/*.test.js" }
+}

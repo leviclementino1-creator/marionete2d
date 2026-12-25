@@ -1,0 +1,500 @@
+{
+  "name": "Novelo",
+  "size": [1400, 2000],
+  "view": [-60, -130, 1520, 2130],
+  "bones": {
+    "hips": {"at": [700, 1240]},
+    "chest": {"parent": "hips", "at": [700, 1080], "soft": 70},
+    "neck": {"parent": "chest", "at": [700, 850], "soft": 30},
+    "head": {"parent": "neck", "at": [700, 772], "tip": [700, 300]},
+    "shoulder.L": {"parent": "chest", "at": [542, 874]},
+    "elbow.L": {"parent": "shoulder.L", "at": [468, 1082], "soft": 60},
+    "wrist.L": {"parent": "elbow.L", "at": [438, 1272], "soft": 20, "tip": [432, 1372]},
+    "hip.L": {"parent": "hips", "at": [631, 1262]},
+    "knee.L": {"parent": "hip.L", "at": [624, 1482], "soft": 54},
+    "ankle.L": {"parent": "knee.L", "at": [618, 1732], "soft": 16, "tip": [614, 1862]},
+    "shoulder.R": {"parent": "chest", "at": [858, 874]},
+    "elbow.R": {"parent": "shoulder.R", "at": [932, 1082], "soft": 60},
+    "wrist.R": {"parent": "elbow.R", "at": [962, 1272], "soft": 20, "tip": [968, 1372]},
+    "hip.R": {"parent": "hips", "at": [769, 1262]},
+    "knee.R": {"parent": "hip.R", "at": [776, 1482], "soft": 54},
+    "ankle.R": {"parent": "knee.R", "at": [782, 1732], "soft": 16, "tip": [786, 1862]}
+  },
+  "turn": {
+    "head": {"center": [700, 540], "radius": 237, "yaw": 20, "pitch": 11, "roll": 8},
+    "body": {"center": [700, 1000], "radius": 170, "height": 700, "yaw": 7}
+  },
+  "arms": {
+    "L": {"bones": ["shoulder.L", "elbow.L", "wrist.L"], "layers": ["arm.L", "hand.L"]},
+    "R": {"bones": ["shoulder.R", "elbow.R", "wrist.R"], "layers": ["arm.R", "hand.R"]}
+  },
+  "legs": {"L": {"bones": ["hip.L", "knee.L", "ankle.L"]}, "R": {"bones": ["hip.R", "knee.R", "ankle.R"]}},
+  "eyes": {
+    "L": {
+      "white": "eye_white.L",
+      "iris": "iris.L",
+      "shine": "shine.L",
+      "lash": "lash.L",
+      "lower": "lower.L",
+      "closed": "eye_closed.L",
+      "happy": "eye_happy.L"
+    },
+    "R": {
+      "white": "eye_white.R",
+      "iris": "iris.R",
+      "shine": "shine.R",
+      "lash": "lash.R",
+      "lower": "lower.R",
+      "closed": "eye_closed.R",
+      "happy": "eye_happy.R"
+    },
+    "travel": [13, 8]
+  },
+  "brows": {"L": "brow.L", "R": "brow.R"},
+  "mouth": {"rest": "mouth_rest", "small": ["mouth_small"], "mid": ["mouth_o", "mouth_mid", "mouth_wide"], "big": ["mouth_o", "mouth_big", "mouth_big"]},
+  "expressions": {
+    "neutral": {},
+    "happy": {
+      "eyes": "happy",
+      "mouth": "mouth_smile",
+      "smile": 1,
+      "brow": {"y": -9, "tilt": 0},
+      "show": {"blush_strong": 1},
+      "head": {"roll": 0.25, "pitch": 0.1}
+    },
+    "smile": {"mouth": "mouth_smile", "smile": 0.8, "brow": {"y": -5}, "show": {"blush_strong": 0.5}},
+    "surprised": {"open": 1.15, "pupil": 0.84, "mouth": "mouth_o", "brow": {"y": -16}, "head": {"pitch": 0.15}},
+    "sad": {"open": 0.96, "mouth": "mouth_sad", "brow": {"y": -4, "tilt": 0.42}, "head": {"pitch": -0.45, "roll": 0.2}},
+    "angry": {"open": 0.84, "mouth": "mouth_flat", "brow": {"y": 12, "tilt": -0.42}, "head": {"pitch": -0.15}},
+    "shy": {
+      "open": 0.86,
+      "mouth": "mouth_flat",
+      "smile": 0.5,
+      "brow": {"y": -5, "tilt": 0.28},
+      "show": {"blush_strong": 1},
+      "head": {"yaw": 0.25, "pitch": -0.35, "roll": 0.35}
+    },
+    "thinking": {"open": 0.9, "mouth": "mouth_flat", "brow": {"y": -6, "tilt": -0.08}, "head": {"yaw": 0.35, "pitch": 0.45, "roll": 0.3}}
+  },
+  "gestures": {
+    "wave": {
+      "in": 0.8,
+      "out": 0.75,
+      "hold": 2.2,
+      "expression": "happy",
+      "body": {"sway": -0.5, "lean": -0.35, "roll": 0.35, "yaw": 0.15},
+      "loop": {"hz": 1.9, "cycles": 4, "swing": [[0.03, 0], [0.17, 0], [0.12, 0.07]]},
+      "arms": {
+        "R": {
+          "image": "layers/arm_wave.R.png",
+          "at": [808, 704],
+          "size": [342, 371],
+          "order": 26,
+          "joints": [[858, 874], [1010, 1036], [1074, 854], [1098, 726]],
+          "mesh": 12,
+          "soft": [60, 24],
+          "front": 58
+        }
+      }
+    },
+    "point": {
+      "in": 0.7,
+      "out": 0.7,
+      "hold": 1.5,
+      "settle": 0.07,
+      "expression": "smile",
+      "body": {"sway": 0.4, "lean": 0.4, "roll": -0.2, "yaw": 0.6, "bodyYaw": 0.5, "pitch": 0.15},
+      "loop": {"hz": 1.1, "cycles": 2, "swing": [[0.02, 0], [0.04, 0], [0.05, 0.06]]},
+      "arms": {
+        "R": {
+          "image": "layers/arm_point.R.png",
+          "at": [808, 758],
+          "size": [406, 323],
+          "order": 26,
+          "joints": [[858, 874], [1004, 1040], [1120, 888], [1206, 790]],
+          "mesh": 12,
+          "soft": [60, 24],
+          "front": 58
+        }
+      }
+    },
+    "hip": {
+      "in": 0.75,
+      "out": 0.7,
+      "hold": 2.5,
+      "expression": "smile",
+      "path": {"front": 0.6, "side": 0.55},
+      "body": {"sway": 0.9, "tilt": -0.6, "lean": -0.3, "roll": -0.3},
+      "arms": {
+        "L": {
+          "image": "layers/arm_hip.L.png",
+          "at": [326, 824],
+          "size": [302, 373],
+          "order": 26,
+          "anchor": "hips",
+          "joints": [[542, 874], [366, 1006], [514, 1128], [596, 1156]],
+          "mesh": 12,
+          "soft": [60, 24]
+        }
+      }
+    },
+    "hands_on_hips": {
+      "in": 0.75,
+      "out": 0.7,
+      "hold": 2.5,
+      "expression": "smile",
+      "path": {"front": 0.6, "side": 0.55},
+      "body": {"lean": 0, "pitch": 0.2},
+      "arms": {
+        "L": {
+          "image": "layers/arm_hip.L.png",
+          "at": [326, 824],
+          "size": [302, 373],
+          "order": 26,
+          "anchor": "hips",
+          "joints": [[542, 874], [366, 1006], [514, 1128], [596, 1156]],
+          "mesh": 12,
+          "soft": [60, 24]
+        },
+        "R": {
+          "image": "layers/arm_hip.L.png",
+          "at": [326, 824],
+          "size": [302, 373],
+          "order": 26,
+          "anchor": "hips",
+          "joints": [[542, 874], [366, 1006], [514, 1128], [596, 1156]],
+          "mirror": true,
+          "delay": 0.1,
+          "mesh": 12,
+          "soft": [60, 24]
+        }
+      }
+    }
+  },
+  "idle": {"breath": 0.27},
+  "hop": {"crouch": 62, "height": 72, "air": 0.3},
+  "motion": {"sway": 28, "lean": 2.2, "tilt": 2},
+  "layers": [
+    {
+      "name": "hair_back",
+      "image": "layers/hair_back.png",
+      "at": [410, 254],
+      "size": [580, 656],
+      "order": 0,
+      "bone": "head",
+      "depth": -0.62,
+      "mesh": 36,
+      "chain": {"path": [[700, 480], [700, 890]], "hz": [4, 1.1], "damping": 0.55, "gravity": 0.5, "limit": 0.35}
+    },
+    {
+      "name": "lock_back.L",
+      "image": "layers/lock_back.L.png",
+      "at": [288, 393],
+      "size": [233, 491],
+      "order": 2,
+      "bone": "head",
+      "depth": -0.5,
+      "chain": {"path": [[454, 470], [410, 620], [400, 740], [348, 850]], "hz": [3.2, 0.8], "damping": 0.5, "gravity": 0.6}
+    },
+    {
+      "name": "lock_back.R",
+      "image": "layers/lock_back.R.png",
+      "at": [879, 393],
+      "size": [233, 491],
+      "order": 2,
+      "bone": "head",
+      "depth": -0.5,
+      "chain": {"path": [[946, 470], [990, 620], [1000, 740], [1052, 850]], "hz": [3.2, 0.8], "damping": 0.5, "gravity": 0.6}
+    },
+    {
+      "name": "skirt_back",
+      "image": "layers/skirt_back.png",
+      "at": [489, 1237],
+      "size": [422, 108],
+      "order": 8,
+      "bone": "hips",
+      "chain": {"path": [[700, 1236], [700, 1335]], "hz": [2.6, 1.5], "damping": 0.5, "wind": 0.6, "flare": 0.03}
+    },
+    {"name": "leg.L", "image": "layers/leg.L.png", "at": [575, 1185], "size": [109, 572], "order": 10, "bone": ["hip.L", "knee.L"], "mesh": 22},
+    {"name": "boot.L", "image": "layers/boot.L.png", "at": [534, 1659], "size": [155, 204], "order": 12, "bone": "ankle.L", "mesh": 26},
+    {"name": "leg.R", "image": "layers/leg.R.png", "at": [717, 1185], "size": [108, 572], "order": 10, "bone": ["hip.R", "knee.R"], "mesh": 22},
+    {"name": "boot.R", "image": "layers/boot.R.png", "at": [711, 1659], "size": [155, 204], "order": 12, "bone": "ankle.R", "mesh": 26},
+    {"name": "scarf_back", "image": "layers/scarf_back.png", "at": [529, 711], "size": [343, 131], "order": 14, "bone": "neck"},
+    {"name": "neck", "image": "layers/neck.png", "at": [628, 720], "size": [144, 160], "order": 15, "bone": ["chest", "neck"]},
+    {"name": "torso", "image": "layers/torso.png", "at": [542, 792], "size": [316, 385], "order": 16, "bone": ["hips", "chest"]},
+    {
+      "name": "skirt",
+      "image": "layers/skirt.png",
+      "at": [449, 1073],
+      "size": [503, 299],
+      "order": 18,
+      "bone": ["hips", "chest"],
+      "depth": 0.05,
+      "mesh": 26,
+      "chain": {"path": [[700, 1096], [700, 1350]], "hz": [3, 1.5], "damping": 0.45, "wind": 0.6, "flare": 0.06}
+    },
+    {"name": "hand.L", "image": "layers/hand.L.png", "at": [380, 1220], "size": [92, 170], "order": 20, "bone": "wrist.L", "mesh": 24},
+    {"name": "arm.L", "image": "layers/arm.L.png", "at": [391, 824], "size": [202, 482], "order": 21, "bone": ["shoulder.L", "elbow.L"], "mesh": 12},
+    {"name": "hand.R", "image": "layers/hand.R.png", "at": [928, 1220], "size": [92, 170], "order": 20, "bone": "wrist.R", "mesh": 24},
+    {"name": "arm.R", "image": "layers/arm.R.png", "at": [808, 824], "size": [201, 482], "order": 21, "bone": ["shoulder.R", "elbow.R"], "mesh": 12},
+    {
+      "name": "scarf_tail.2",
+      "image": "layers/scarf_tail.2.png",
+      "at": [586, 858],
+      "size": [107, 286],
+      "order": 23,
+      "bone": "chest",
+      "depth": 0.25,
+      "chain": {"path": [[626, 870], [642, 950], [652, 1030], [650, 1135]], "hz": [2.8, 1.0], "damping": 0.4, "gravity": 0.5}
+    },
+    {
+      "name": "scarf_tail.1",
+      "image": "layers/scarf_tail.1.png",
+      "at": [528, 855],
+      "size": [115, 348],
+      "order": 24,
+      "bone": "chest",
+      "depth": 0.3,
+      "chain": {"path": [[600, 868], [582, 960], [572, 1060], [578, 1195]], "hz": [2.6, 0.85], "damping": 0.4, "gravity": 0.5}
+    },
+    {"name": "scarf", "image": "layers/scarf.png", "at": [519, 732], "size": [362, 175], "order": 28, "bone": "neck", "depth": 0.12},
+    {"name": "scarf_knot", "image": "layers/scarf_knot.png", "at": [565, 831], "size": [96, 82], "order": 29, "bone": "neck", "depth": 0.3},
+    {"name": "face", "image": "layers/face.png", "at": [457, 278], "size": [486, 489], "order": 40, "bone": "head", "mesh": 26},
+    {
+      "name": "hair_shadow",
+      "image": "layers/hair_shadow.png",
+      "at": [430, 410],
+      "size": [540, 213],
+      "order": 41,
+      "bone": "head",
+      "depth": 0.02,
+      "blend": "multiply",
+      "mask": "face"
+    },
+    {"name": "blush", "image": "layers/blush.png", "at": [489, 608], "size": [422, 76], "order": 42, "bone": "head", "depth": 0.02, "opacity": 0.55},
+    {"name": "blush_strong", "image": "layers/blush.png", "at": [489, 608], "size": [422, 76], "order": 42.5, "bone": "head", "depth": 0.02},
+    {
+      "name": "nose",
+      "image": "layers/nose.png",
+      "at": [684, 607],
+      "size": [32, 30],
+      "order": 43,
+      "bone": "head",
+      "depth": 0.12,
+      "turned": {"image": "layers/nose.turned.png", "at": [770, 604], "size": [30, 32], "time": 0.03}
+    },
+    {
+      "name": "mouth_rest",
+      "image": "layers/mouth_rest.png",
+      "at": [671, 676],
+      "size": [58, 20],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {
+      "name": "mouth_smile",
+      "image": "layers/mouth_smile.png",
+      "at": [646, 666],
+      "size": [109, 38],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {
+      "name": "mouth_sad",
+      "image": "layers/mouth_sad.png",
+      "at": [671, 674],
+      "size": [58, 23],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {
+      "name": "mouth_flat",
+      "image": "layers/mouth_flat.png",
+      "at": [670, 677],
+      "size": [60, 16],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {
+      "name": "mouth_small",
+      "image": "layers/mouth_small.png",
+      "at": [678, 673],
+      "size": [44, 28],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {
+      "name": "mouth_mid",
+      "image": "layers/mouth_mid.png",
+      "at": [666, 667],
+      "size": [68, 49],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {
+      "name": "mouth_big",
+      "image": "layers/mouth_big.png",
+      "at": [650, 663],
+      "size": [100, 73],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {"name": "mouth_o", "image": "layers/mouth_o.png", "at": [679, 663], "size": [42, 48], "order": 44, "bone": "head", "depth": 0.03, "mesh": 16},
+    {
+      "name": "mouth_wide",
+      "image": "layers/mouth_wide.png",
+      "at": [656, 670],
+      "size": [88, 37],
+      "order": 44,
+      "bone": "head",
+      "depth": 0.03,
+      "mesh": 16
+    },
+    {"name": "eye_white.L", "image": "layers/eye_white.L.png", "at": [535, 496], "size": [116, 131], "order": 45, "bone": "head", "mesh": 10},
+    {
+      "name": "iris.L",
+      "image": "layers/iris.L.png",
+      "at": [547, 505],
+      "size": [95, 117],
+      "order": 46,
+      "bone": "head",
+      "mesh": 14,
+      "mask": "eye_white.L"
+    },
+    {
+      "name": "shine.L",
+      "image": "layers/shine.L.png",
+      "at": [561, 518],
+      "size": [60, 81],
+      "order": 47,
+      "bone": "head",
+      "mesh": 14,
+      "mask": "eye_white.L"
+    },
+    {"name": "lower.L", "image": "layers/lower.L.png", "at": [547, 607], "size": [77, 27], "order": 48, "bone": "head", "mesh": 12},
+    {"name": "lash.L", "image": "layers/lash.L.png", "at": [509, 484], "size": [146, 83], "order": 49, "bone": "head", "depth": 0.02, "mesh": 10},
+    {
+      "name": "eye_closed.L",
+      "image": "layers/eye_closed.L.png",
+      "at": [509, 572],
+      "size": [145, 46],
+      "order": 49,
+      "bone": "head",
+      "depth": 0.02,
+      "mesh": 14
+    },
+    {
+      "name": "eye_happy.L",
+      "image": "layers/eye_happy.L.png",
+      "at": [516, 538],
+      "size": [138, 63],
+      "order": 49,
+      "bone": "head",
+      "depth": 0.02,
+      "mesh": 14
+    },
+    {
+      "name": "lock_front.L",
+      "image": "layers/lock_front.L.png",
+      "at": [364, 447],
+      "size": [149, 403],
+      "order": 50,
+      "bone": "head",
+      "depth": 0.05,
+      "chain": {"path": [[468, 490], [432, 600], [428, 700], [482, 840]], "hz": [3.4, 0.95], "damping": 0.5, "gravity": 0.6}
+    },
+    {"name": "eye_white.R", "image": "layers/eye_white.R.png", "at": [749, 496], "size": [116, 131], "order": 45, "bone": "head", "mesh": 10},
+    {
+      "name": "iris.R",
+      "image": "layers/iris.R.png",
+      "at": [759, 505],
+      "size": [95, 117],
+      "order": 46,
+      "bone": "head",
+      "mesh": 14,
+      "mask": "eye_white.R"
+    },
+    {
+      "name": "shine.R",
+      "image": "layers/shine.R.png",
+      "at": [773, 518],
+      "size": [60, 81],
+      "order": 47,
+      "bone": "head",
+      "mesh": 14,
+      "mask": "eye_white.R"
+    },
+    {"name": "lower.R", "image": "layers/lower.R.png", "at": [776, 607], "size": [78, 27], "order": 48, "bone": "head", "mesh": 12},
+    {"name": "lash.R", "image": "layers/lash.R.png", "at": [745, 484], "size": [146, 83], "order": 49, "bone": "head", "depth": 0.02, "mesh": 10},
+    {
+      "name": "eye_closed.R",
+      "image": "layers/eye_closed.R.png",
+      "at": [747, 572],
+      "size": [144, 46],
+      "order": 49,
+      "bone": "head",
+      "depth": 0.02,
+      "mesh": 14
+    },
+    {
+      "name": "eye_happy.R",
+      "image": "layers/eye_happy.R.png",
+      "at": [746, 538],
+      "size": [138, 63],
+      "order": 49,
+      "bone": "head",
+      "depth": 0.02,
+      "mesh": 14
+    },
+    {
+      "name": "lock_front.R",
+      "image": "layers/lock_front.R.png",
+      "at": [887, 447],
+      "size": [149, 403],
+      "order": 50,
+      "bone": "head",
+      "depth": 0.05,
+      "chain": {"path": [[932, 490], [968, 600], [972, 700], [918, 840]], "hz": [3.4, 0.95], "damping": 0.5, "gravity": 0.6}
+    },
+    {
+      "name": "hair_front",
+      "image": "layers/hair_front.png",
+      "at": [393, 218],
+      "size": [613, 408],
+      "order": 52,
+      "bone": "head",
+      "depth": 0.1,
+      "mesh": 22,
+      "turned": {"image": "layers/hair_front.turned.png", "at": [438, 221], "size": [566, 413]}
+    },
+    {"name": "brow.L", "image": "layers/brow.L.png", "at": [543, 457], "size": [98, 27], "order": 53, "bone": "head", "depth": 0.08, "mesh": 16},
+    {"name": "brow.R", "image": "layers/brow.R.png", "at": [759, 457], "size": [98, 27], "order": 53, "bone": "head", "depth": 0.08, "mesh": 16},
+    {"name": "needles", "image": "layers/needles.png", "at": [563, 53], "size": [275, 230], "order": 54, "bone": "head", "depth": 0.02},
+    {
+      "name": "curl",
+      "image": "layers/curl.png",
+      "at": [751, 74],
+      "size": [165, 101],
+      "order": 55,
+      "bone": "head",
+      "depth": 0.02,
+      "mesh": 14,
+      "chain": {"path": [[772, 150], [812, 110], [870, 96], [905, 130]], "hz": [4.5, 1.6], "damping": 0.3, "gravity": 0, "wind": 0.8, "limit": 0.28}
+    },
+    {"name": "yarn_ball", "image": "layers/yarn_ball.png", "at": [593, 69], "size": [215, 215], "order": 56, "bone": "head", "depth": 0.04}
+  ]
+}

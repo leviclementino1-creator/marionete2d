@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>marionete2d - estúdio</title>
+<link rel="stylesheet" href="studio.css">
+<main id="stage">
+  <canvas id="view"></canvas>
+  <img id="reference" alt="" hidden>
+  <div id="status" role="status">carregando...</div>
+</main>
+<aside>
+  <h1>Estúdio</h1>
+  <section>
+    <h2>Personagem</h2>
+    <form id="load"><input id="address" aria-label="Endereço do character.json" spellcheck="false"><button>Abrir</button></form>
+    <label class="file">Abrir uma pasta do computador<input id="folder" type="file" webkitdirectory multiple></label>
+    <p id="problem" class="problem" hidden></p>
+  </section>
+  <section>
+    <h2>Gestos</h2><div id="gestures" class="buttons"></div>
+    <label class="check"><input type="checkbox" id="hold"> segurar o gesto até eu soltar</label>
+  </section>
+  <section><h2>Expressões</h2><div id="expressions" class="buttons"></div></section>
+  <section>
+    <h2>Movimento</h2>
+    <div class="buttons"><button data-hop="1">Pulinho</button><button data-hop="3">Três pulos</button><button id="blink">Piscar</button></div>
+    <label class="check"><input type="checkbox" id="follow"> olhar para o mouse</label>
+    <label class="check"><input type="checkbox" id="still"> parar a vida própria</label>
+  </section>
+  <section>
+    <h2>Controles</h2><p class="hint">Mexeu, ele segura. Clique no nome para soltar.</p>
+    <div id="sliders"></div><button id="release">Soltar todos</button>
+  </section>
+  <section>
+    <h2>Voz</h2>
+    <div class="buttons"><button id="mic">Microfone</button><button id="fake">Fala de mentira</button></div>
+    <label class="file">Tocar um arquivo de áudio<input id="audio" type="file" accept="audio/*,video/*"></label>
+  </section>
+  <section>
+    <h2>Conferir</h2>
+    <label>Velocidade <select id="speed"><option value="1">normal</option><option value=".5">metade</option><option value=".2">5x mais lenta</option><option value=".05">20x mais lenta</option><option value="0">parada</option></select></label>
+    <button id="frame">Avançar um quadro</button>
+    <label class="check"><input type="checkbox" id="slow"> simular PC lento (10 quadros por segundo)</label>
+    <label>Mostrar <select id="only"><option value="">tudo</option><option value="arms">só os braços</option><option value="legs">só as pernas</option><option value="head">só a cabeça</option></select></label>
+    <label>Lupa na emenda <select id="seam"><option value="">desligada</option></select></label>
+    <p class="hint">Roda do mouse aproxima, arrastar move, dois cliques voltam.</p>
+    <label>Fundo <select id="background"><option value="light">claro</option><option value="dark">escuro</option><option value="green">verde</option><option value="none">transparente</option></select></label>
+    <details><summary>Camadas</summary><div id="layers"></div></details>
+  </section>
+  <section>
+    <h2>Referência por cima</h2>
+    <label class="file">Escolher imagem<input id="pick" type="file" accept="image/*"></label>
+    <label>Opacidade <input id="opacity" type="range" min="0" max="1" step=".01" value=".5"></label>
+    <label>Tamanho <input id="size" type="range" min=".2" max="3" step=".005" value="1"></label>
+    <label>Lado <input id="moveX" type="range" min="-1000" max="1000" value="0"></label>
+    <label>Altura <input id="moveY" type="range" min="-1000" max="1000" value="0"></label>
+  </section>
+  <section>
+    <h2>Folha de quadros</h2><p class="hint">O movimento inteiro lado a lado, numa imagem só.</p>
+    <label>Movimento <select id="what"></select></label>
+    <label>Quadros <input id="count" type="number" min="4" max="48" value="16"></label>
+    <label>Duração (s) <input id="length" type="number" min=".2" max="20" step=".1" value="1.6"></label>
+    <button id="export">Salvar a folha (PNG)</button>
+  </section>
+</aside>
+<script type="module" src="studio.js"></script>
+</html>

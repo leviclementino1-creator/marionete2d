@@ -1,0 +1,27 @@
+:root { --ink: #2c2a33; --paper: #f7f4ef; --line: #d9d2c6; --go: #1f7f7a; color-scheme: light }
+* { box-sizing: border-box }
+html, body { margin: 0; height: 100% }
+body { display: grid; grid-template-columns: 1fr 330px; font: 14px/1.45 system-ui, sans-serif; color: var(--ink); background: var(--paper) }
+#stage { position: relative; overflow: hidden; background: #dfeeee; min-width: 0; min-height: 0 }
+#stage.dark { background: #1e1e28 } #stage.green { background: #00b140 }
+#stage.none { background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 0 / 24px 24px }
+#view { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab }
+#reference { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; max-width: none }
+#status { position: absolute; left: 10px; bottom: 10px; padding: 4px 9px; border-radius: 6px; background: #000a; color: #fff; font-variant-numeric: tabular-nums }
+aside { overflow-y: auto; border-left: 1px solid var(--line); padding: 14px 16px 40px }
+h1 { font-size: 18px; margin: 0 0 6px } h2 { font-size: 14px; margin: 0 0 8px }
+section { padding: 14px 0; border-top: 1px solid var(--line); display: grid; gap: 8px }
+.buttons { display: flex; flex-wrap: wrap; gap: 6px }
+button, select, input:not([type=range]):not([type=checkbox]) { font: inherit; color: inherit; border: 1px solid var(--line); border-radius: 6px; background: #fff; padding: 5px 10px; min-width: 0 }
+button { cursor: pointer } button:hover { border-color: var(--go) } button.on { background: var(--go); border-color: var(--go); color: #fff }
+:focus-visible { outline: 2px solid var(--go); outline-offset: 1px }
+label { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 8px }
+.check, .file { display: flex } .file { flex-wrap: wrap } .file input { width: 100% }
+#load { display: flex; gap: 6px } #load input { flex: 1 }
+.slider { display: grid; grid-template-columns: 96px 1fr 42px; gap: 8px; align-items: center }
+.slider button { border: 0; background: none; padding: 0; text-align: left } .slider.held button { color: var(--go); font-weight: 700 }
+.slider output { text-align: right; font-variant-numeric: tabular-nums }
+input[type=range] { width: 100%; accent-color: var(--go) }
+.hint { margin: 0; color: #6b6673; font-size: 13px } .problem { margin: 0; color: #a1261d; overflow-wrap: anywhere }
+#layers { max-height: 260px; overflow: auto }
+@media (max-width: 720px) { body { grid-template-columns: 1fr; grid-template-rows: 55vh 1fr } aside { border-left: 0 } }
