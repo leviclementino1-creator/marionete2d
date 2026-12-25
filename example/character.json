@@ -481,8 +481,8 @@
       "mesh": 22,
       "turned": {"image": "layers/hair_front.turned.png", "at": [438, 221], "size": [566, 413]}
     },
-    {"name": "brow.L", "image": "layers/brow.L.png", "at": [543, 457], "size": [98, 27], "order": 53, "bone": "head", "depth": 0.08, "mesh": 16},
-    {"name": "brow.R", "image": "layers/brow.R.png", "at": [759, 457], "size": [98, 27], "order": 53, "bone": "head", "depth": 0.08, "mesh": 16},
+    {"name": "brow.L", "image": "layers/brow.L.png", "at": [543, 457], "size": [97, 27], "order": 53, "bone": "head", "depth": 0.08, "mesh": 16},
+    {"name": "brow.R", "image": "layers/brow.R.png", "at": [760, 457], "size": [97, 27], "order": 53, "bone": "head", "depth": 0.08, "mesh": 16},
     {"name": "needles", "image": "layers/needles.png", "at": [563, 53], "size": [275, 230], "order": 54, "bone": "head", "depth": 0.02},
     {
       "name": "curl",

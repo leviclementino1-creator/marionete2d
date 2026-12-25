@@ -112,7 +112,7 @@ Desenhe a peça **como ela aparece** com a cabeça toda virada para a direita da
 ### Expressões
 
 ```json
-"shy": { "open": 0.86, "mouth": "mouth_flat", "smile": 0.5, "brow": { "y": -5, "tilt": 0.18 }, "show": { "blush_strong": 1 }, "head": { "yaw": 0.25, "pitch": -0.35 } }
+"shy": { "open": 0.86, "mouth": "mouth_flat", "smile": 0.5, "brow": { "y": -5, "tilt": 0.28 }, "show": { "blush_strong": 1 }, "head": { "yaw": 0.25, "pitch": -0.35 } }
 ```
 
 `open` abertura do olho (1 normal, 1.15 susto); `pupil` tamanho da íris; `eyes: "happy"` troca pelo desenho sorrindo; `smile` sobe a pálpebra de baixo; `brow.y` em px (negativo sobe) e `brow.tilt` (positivo triste, negativo bravo); `show` acende camadas; `head` soma `yaw`, `pitch`, `roll` de -1 a 1.
